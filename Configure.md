@@ -1,4 +1,4 @@
-# Module configuration
+## Module configuration
 
 Example
 -----------------

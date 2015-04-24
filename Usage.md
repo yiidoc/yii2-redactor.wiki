@@ -54,10 +54,12 @@ use yii\redactor\widgets\Redactor;
 Widget client options are used to configure view and settings Redactor control.
 
 <table>
-<tr><td> <b>Widget client option</b> </td><td> <b>Description</b> </td></tr>
-<tr><td> imageManagerJson </td><td> Url to controller action responsible for image browsing </td></tr>
-<tr><td> imageUpload </td><td> Url to controller action responsible for upload and save image files </td></tr>
-<tr><td> fileUpload </td><td> Url to controller action responsible for upload and save files </td></tr>
+<tr><td> <b>Widget client option</b> </td><td> <b>Type</b> </td><td> <b>Description</b> </td></tr>
+<tr><td> buttonSource </td><td> boolean </td><td> This setting adds HTML code view button to the toolbar </td></tr>
+<tr><td> fileUpload </td><td> string </td><td> Url to controller action responsible for upload and save files </td></tr>
+<tr><td> imageManagerJson </td><td> string </td><td> Url to controller action responsible for image browsing </td></tr>
+<tr><td> imageUpload </td><td> string </td><td> Url to controller action responsible for upload and save image files </td></tr>
+<tr><td> language </td><td> string </td><td> This setting specify language of all toolbar labels </td></tr>
 </table>
 
 :blue_book: More options on website: http://imperavi.com/redactor/docs/settings/

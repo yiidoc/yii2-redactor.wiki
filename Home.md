@@ -13,7 +13,6 @@ Usage the widget
 ---------------
 
 * [Usage](Usage)
-* [Customize](Customize)
 
 
 More information you can also find on webpage: http://imperavi.com/redactor/docs/

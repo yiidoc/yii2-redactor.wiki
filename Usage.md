@@ -33,7 +33,12 @@ use yii\redactor\widgets\Redactor;
 
     <?= $form->field($model, 'title') ?>
 
-    <?= $form->field($model, 'post_content')->widget(Redactor::className()) ?>
+    <?= $form->field($model, 'post_content')->widget(Redactor::className(), [
+        'clientOptions' => [
+            'buttonSource' => true,
+            'language' => 'ru',
+        ],
+    ]) ?>
 
     <div class="form-group">
         <?= Html::submitButton('Create') ?>

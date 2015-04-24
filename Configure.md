@@ -1,4 +1,4 @@
-First, you need to configure new module.
+# Module configuration
 
 Example
 -----------------

@@ -1,6 +1,6 @@
 ## Module configuration
 
-### Example
+### Example configuration
 
 ```php
     'modules' => [
@@ -8,7 +8,7 @@
     ],
 ```
 
-### Options
+### Module options
 
 <table>
 <tr><td> <b>Module option</b> </td><td> <b>Description</b> </td></tr>

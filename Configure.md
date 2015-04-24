@@ -1,15 +1,15 @@
 ## Module configuration
 
-Example
------------------
+### Example
+
 ```php
     'modules' => [
         'redactor' => 'yii\redactor\RedactorModule',
     ],
 ```
 
-Options
------------------
+### Options
+
 <table>
 <tr><td> <b>Module option</b> </td><td> <b>Description</b> </td></tr>
 <tr><td> uploadDir </td><td> Path to directory on web server file system (directory to store files) </td></tr>

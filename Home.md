@@ -5,15 +5,15 @@ Redactor website: http://imperavi.com/redactor/
 Getting Started
 ---------------
 
-* [Installing](../Installation)
-* [Configure](../Configure)
+* [Installing](Installation)
+* [Configure](Configure)
 
 
 Usage the widget
 ---------------
 
-* [Usage](../Usage)
-* [Customize](../Customize)
+* [Usage](Usage)
+* [Customize](Customize)
 
 
 More information you can also find on webpage: http://imperavi.com/redactor/docs/

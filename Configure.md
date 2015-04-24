@@ -12,7 +12,7 @@
 
 <table>
 <tr><td> <b>Module option</b> </td><td> <b>Description</b> </td></tr>
-<tr><td> uploadDir </td><td> Path to directory on web server file system (directory to store files) </td></tr>
+<tr><td> uploadDir </td><td> Path to directory on web server file system (directory to store files), you can use aliases like @webroot </td></tr>
 <tr><td> uploadPath </td><td> Url to directory on web server (base url to access files) </td></tr>
 </table>
 
